@@ -1,0 +1,2 @@
+[functions.admin-pin]
+verify_jwt = false
